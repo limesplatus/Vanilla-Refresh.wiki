@@ -40,11 +40,11 @@ A6 - Images, audio, and text from my projects may be used in content you produce
 
 B1 - You may NOT redistribute or reupload this project, modified or unmodified.
 
-B3 - You may NOT redistribute or reupload modified versions of this project in modpacks. There is an exception for one file in Vanilla Refresh, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
+B2 - You may NOT redistribute or reupload modified versions of this project in modpacks. There is an exception for one file in Vanilla Refresh, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
-B4 - You may NOT use entire chunks of code of this project in your own project
+B3 - You may NOT use entire chunks of code of this project in your own project
 
-B5 - You may NOT redistribute single parts or standalones of this project.
+B4 - You may NOT redistribute single parts, files, or standalones of this project.
 
 
 
