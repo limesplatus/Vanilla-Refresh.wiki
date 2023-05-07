@@ -30,7 +30,7 @@ A4 - You are PERMITTED to use my projects in your own modpacks but credit must b
 
 A5 - You are PERMITTED to make content on websites such as Youtube, Instagram, Twitter, or on your own website covering my projects. You may also monetize this content. If providing a download link, it MUST link back to the official Project Pages.
 
-
+A6 - Images, audio, and text from my projects may be used in content you produce but credit must be given.
 
 
 
@@ -42,13 +42,9 @@ B1 - You may NOT redistribute or reupload this project.
 
 B2 - You may NOT redistribute modified versions of this project. Exception for one file in Vanilla Refresh, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
-B3 - You may NOT redistribute modified versions of this project that claim to add new features. 
-This will still count as modifying my pack even if its claiming to "add" to it.
+B3 - You may NOT use entire chunks of code of this project in your own project
 
-B4 - You may NOT use entire chunks of code of this project in your own project
-
-B5 - You may NOT redistribute single parts or standalones of this project.
-
+B4 - You may NOT redistribute single parts or standalones of this project.
 
 
 
