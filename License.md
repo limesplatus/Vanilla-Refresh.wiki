@@ -21,7 +21,7 @@ Some websites directly reupload my content. This breaks **rule B1** of the licen
 A1 - You are PERMITTED to freely use this project on singleplayer worlds and multiplayer 
 worlds in your Minecraft game. 
 
-A2 - You are PERMITTED to modify this project's code in single player or in your own servers. Click [here](https://github.com/SpluoSplatus/Ultris/wiki/License#gray-zone-and-exceptions) to view more info about modpack deving and modification in modpacks.
+A2 - You are PERMITTED to modify this project's code in single player or in your own servers. [Click here to view more info about modpack deving and modification in modpacks.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
 A3 - You are PERMITTED to view this project's code and take reference and learn from it.
 
@@ -39,7 +39,7 @@ A5 - You are PERMITTED to make content on websites such as Youtube, Instagram, T
 
 B1 - You may NOT redistribute or reupload this project.
 
-B2 - You may NOT redistribute modified versions of this project. Exception for one file in Vanilla Refresh, [click here to view](https://github.com/SpluoSplatus/Ultris/wiki/License#gray-zone-and-exceptions).
+B2 - You may NOT redistribute modified versions of this project. Exception for one file in Vanilla Refresh, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
 B3 - You may NOT redistribute modified versions of this project that claim to add new features. 
 This will still count as modifying my pack even if its claiming to "add" to it.
