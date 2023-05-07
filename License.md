@@ -38,11 +38,9 @@ A6 - Images, audio, and text from my projects may be used in content you produce
 
 # Prohibited Uses
 
-B1 - You may NOT redistribute or reupload this project.
+B1 - You may NOT redistribute or reupload this project, modified or unmodified.
 
-B2 - You may NOT redistribute modified versions of this project.
-
-B3 - You may NOT redistribute modified versions of this project in modpacks. There is an exception for one file in Vanilla Refresh, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
+B3 - You may NOT redistribute or reupload modified versions of this project in modpacks. There is an exception for one file in Vanilla Refresh, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
 B4 - You may NOT use entire chunks of code of this project in your own project
 
@@ -52,7 +50,7 @@ B5 - You may NOT redistribute single parts or standalones of this project.
 
 # Gray Zone and Exceptions
 
-C1 - **Modpack Devs:** You may edit my project Vanilla Refresh, specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may edit the default settings file. The file where the default settings is set is `data\vanilla_refresh\functions\other\default_settings.mcfunction` within the zip/jar. Change the values in this file to your liking and then rezip/rejar the project. This is the only file you have to modify to change the default settings.
+C1 - **Modpack Devs:** You may modify my project Vanilla Refresh, specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may modify the default settings file. The file where the default settings is set is `data\vanilla_refresh\functions\other\default_settings.mcfunction` within the zip/jar. Change the values in this file to your liking and then rezip/rejar the project. This is the only file you have to modify to change the default settings.
 
 C2 - Addons and compatibility are 100% allowed, but it still must follow
 the rule to not steal code or assets. References to file paths, for example "1_splatus:spellbound/items/dagger" and the likes is allowed for compatibility.
