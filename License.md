@@ -59,7 +59,7 @@ C1 - **Modpack Devs:** You may edit my project Vanilla Refresh, specifically onl
 C2 - Addons and compatibility are 100% allowed, but it still must follow
 the rule to not steal code or assets. References to file paths, for example "1_splatus:spellbound/items/dagger" and the likes is allowed for compatibility.
 
-C3 - Cracked/pirated users should not be using my datapacks, but there isn't much I can do about it besides telling you don't pirate. Consider giving Mojang the money they deserve for their game
+C3 - Cracked/pirated users should not be using my projects, but there isn't much I can do about it besides telling you don't pirate. Consider giving Mojang the money they deserve for their game
 
 C4 - Mojang Studios may use all the content and ideas provided in this pack as part of their game. 
 
