@@ -5,8 +5,7 @@
 > <- [Ultris Wiki](https://github.com/AndresSplatus/Ultris/wiki)
 
 
-*Modified: 04/21/2023*
-*Modified: 05/07/2023*
+*Last Modified: 5/7/2023*
 
 The license for all of my Minecraft content! If you have any questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF) or send me a DM.
 
