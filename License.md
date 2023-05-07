@@ -10,21 +10,23 @@
 The license for all of my Minecraft content! If you have any questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF) or send me a DM.
 
 
+### Unofficial Download Notice
+Some websites illegally reupload my content directly onto their platform. These break my license, but are also **not official nor endorsed by LimeSplatus**, so they may have old project files, outdated information, or even content that can harm your computer. Do not download my projects from websites that aren't official unless the download button links to my official project pages. Any harmful content downloaded from non-official project pages is not faulty of LimeSplatus. The following download links are officially provided by LimeSplatus: [Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh), [Spellbound Weapons](https://modrinth.com/datapack/spellbound-weapons), [Ultris](https://modrinth.com/datapack/ultris), [Scorched](https://modrinth.com/datapack/scorched), [Refined Advancements](https://modrinth.com/datapack/refined-advancements), [Splatus Datapack Resources](https://modrinth.com/resourcepack/splatus-datapack-resources)  
+
 # Permitted Uses
 
 
-- You are PERMITTED to freely use this project on singleplayer worlds and multiplayer 
+A1 - You are PERMITTED to freely use this project on singleplayer worlds and multiplayer 
 worlds in your Minecraft game. 
 
-- You are PERMITTED to modify this project's code in single player or in your own servers. Click [here](https://github.com/SpluoSplatus/Ultris/wiki/License#gray-zone-and-exceptions) to view more info about modpack deving and modification in modpacks.
+A2 - You are PERMITTED to modify this project's code in single player or in your own servers. Click [here](https://github.com/SpluoSplatus/Ultris/wiki/License#gray-zone-and-exceptions) to view more info about modpack deving and modification in modpacks.
 
-- You are PERMITTED to view this packs code and take reference and learn from it.
+A3 - You are PERMITTED to view this project's code and take reference and learn from it.
 
-- You are PERMITTED to use my packs in your own modpacks but credit must be included in some way
+A4 - You are PERMITTED to use my projects in your own modpacks but credit must be included in some way
 
-- You are PERMITTED to make content on platforms such as Youtube, Instagram, Twitter and
-other media/social media platforms relating to my packs. You may also monetize 
-videos of these kinds. 
+A5 - You are PERMITTED to make content on websites such as Youtube, Instagram, Twitter, or on your own website covering my projects. You may also monetize this content. If providing a download link, it MUST link back to the official Project Pages.
+
 
 
 
@@ -33,41 +35,38 @@ videos of these kinds.
 
 # Prohibited Uses
 
-- You may NOT redistribute or reupload this project.
+B1 - You may NOT redistribute or reupload this project.
 
-- You may NOT redistribute modified versions of this project. There is an exception for one file in Vanilla Refresh, click [here](https://github.com/SpluoSplatus/Ultris/wiki/License#gray-zone-and-exceptions) to view.
+B2 - You may NOT redistribute modified versions of this project. Exception for one file in Vanilla Refresh, [click here to view](https://github.com/SpluoSplatus/Ultris/wiki/License#gray-zone-and-exceptions).
 
-- You may NOT redistribute modified versions of this project that add new features. 
-This will still count as modifying my pack even if its "adding" to it.
+B3 - You may NOT redistribute modified versions of this project that claim to add new features. 
+This will still count as modifying my pack even if its claiming to "add" to it.
 
-- You may NOT use direct chunks of code of this project in your own project
+B4 - You may NOT use entire chunks of code of this project in your own project
 
-- You may NOT redistribute single parts or standalones of this project.
+B5 - You may NOT redistribute single parts or standalones of this project.
 
 
 
 
 # Gray Zone and Exceptions
 
-- **Modpack Devs:** You may edit my project Vanilla Refresh, specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may edit the default settings file. The file where the default settings is set is `data\vanilla_refresh\functions\other\default_settings.mcfunction` within the zip/jar. Change the values in this file to your liking and then rezip/rejar the project. This is the only file you have to modify to change the default settings.
+C1 - **Modpack Devs:** You may edit my project Vanilla Refresh, specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may edit the default settings file. The file where the default settings is set is `data\vanilla_refresh\functions\other\default_settings.mcfunction` within the zip/jar. Change the values in this file to your liking and then rezip/rejar the project. This is the only file you have to modify to change the default settings.
 
+C2 - Addons and compatibility are 100% allowed, but it still must follow
+the rule to not steal code or assets. References to file paths, for example "1_splatus:spellbound/items/dagger" and the likes is allowed for compatibility.
 
-- This pack is only allowed to be modified and used in your single
-player worlds and servers. Do NOT redistribute to other users or post your modified file online.
+C3 - Cracked/pirated users should not be using my datapacks, but there isn't much I can do about it besides telling you don't pirate. Consider giving Mojang the money they deserve for their game
 
-- Addons and compatibility are allowed, but it still must follow
-the rule to not steal code or assets. References to file paths, for example "1_splatus:spellbound/items/dagger" is allowed for compatibility.
+C4 - Mojang Studios may use all the content and ideas provided in this pack as part of their game. 
 
-- I don't really like cracked/pirated users using my datapacks, but there isn't much I can do about it besides telling you don't pirate. Consider giving Mojang the money they deserve for their game
-
-- Mojang Studios may use all the content and ideas provided in this pack as part of their game. 
-
-- Exceptions to this license
+C5 - Exceptions to this license
 may be granted to certain individuals if requested, or to collaborators of my projects or Mojang.
 
 
 
-====================================================================================================================
+***
+
 
 All works of LimeSplatus are of and owned by LimeSplatus.
 
