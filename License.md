@@ -44,9 +44,9 @@ B2 - You may NOT redistribute modified versions of this project.
 
 B3 - You may NOT redistribute modified versions of this project in modpacks. There is an exception for one file in Vanilla Refresh, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
-B3 - You may NOT use entire chunks of code of this project in your own project
+B4 - You may NOT use entire chunks of code of this project in your own project
 
-B4 - You may NOT redistribute single parts or standalones of this project.
+B5 - You may NOT redistribute single parts or standalones of this project.
 
 
 
