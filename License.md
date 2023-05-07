@@ -20,7 +20,7 @@ worlds in your Minecraft game.
 
 - You are PERMITTED to view this packs code and take reference and learn from it.
 
-- You are PERMITTED to use my packs in your own modpacks, please put credit though!
+- You are PERMITTED to use my packs in your own modpacks but credit must be included in some way
 
 - You are PERMITTED to make content on platforms such as Youtube, Instagram, Twitter and
 other media/social media platforms relating to my packs. You may also monetize 
