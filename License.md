@@ -14,6 +14,7 @@ The license for all of my Minecraft content! If you have any questions, ask on m
 ### Unofficial Download Notice
 Some websites directly reupload my content. This breaks **rule B1** of the license below, but are also **not official nor endorsed by LimeSplatus**, so they may have old project files, outdated information, or even content that can harm your computer. Do not download my projects from websites that aren't official unless the download button links to my official project pages. Any harmful content downloaded from project pages not provided by LimeSplatus is not faulty of LimeSplatus. The following download links are officially provided by LimeSplatus: [Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh), [Spellbound Weapons](https://modrinth.com/datapack/spellbound-weapons), [Ultris](https://modrinth.com/datapack/ultris), [Scorched](https://modrinth.com/datapack/scorched), [Refined Advancements](https://modrinth.com/datapack/refined-advancements), [Splatus Datapack Resources](https://modrinth.com/resourcepack/splatus-datapack-resources)  
 
+***
 
 # Permitted Uses
 
