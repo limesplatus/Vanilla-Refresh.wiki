@@ -9,7 +9,7 @@
 
 *Last Revised:* 6/1/2023
 
-The license for all of my Minecraft projects! If you have questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF), or if its private, feel free to send a DM to LimeSplatus#4730, though it may take some time for me to answer.
+The license for all of my Minecraft projects! If you have questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF), or if its private, feel free to send a DM to @limesplatus, though it may take some time for me to answer.
 
 ***
 
