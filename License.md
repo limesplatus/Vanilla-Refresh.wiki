@@ -5,9 +5,9 @@
 > <- [Ultris Wiki](https://github.com/AndresSplatus/Ultris/wiki)
 
 
-*Last Modified: 5/7/2023*
+*Last Modified: 7/13/2023*
 
-*Last Revised:* 6/1/2023
+*Last Revised:* 7/13/2023
 
 The license for all of my Minecraft projects! If you have questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF), or if its private, feel free to send a DM to @limesplatus, though it may take some time for me to answer.
 
@@ -34,6 +34,7 @@ A5 - You are PERMITTED to make content on websites such as Youtube, Instagram, T
 
 A6 - Images, audio, and text from my projects may be used in content you produce but credit must be given.
 
+A7 - You are PERMITTED to have my projects in your own public adventure maps/world
 
 
 
