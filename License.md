@@ -43,7 +43,7 @@ A7 - You are PERMITTED to have my projects in your own public adventure maps/wor
 
 B1 - You may NOT redistribute or reupload this project, modified or unmodified.
 
-B2 - You may NOT redistribute or reupload modified versions of this project in modpacks. There is an exception for one file in Vanilla Refresh, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
+B2 - You may NOT redistribute or reupload modified versions of this project in modpacks. Exception for one file type, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
 B3 - You may NOT use entire chunks of code of this project in your own project
 
