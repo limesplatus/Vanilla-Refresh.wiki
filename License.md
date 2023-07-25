@@ -53,7 +53,7 @@ B4 - You may NOT redistribute single parts, files, or standalones of this projec
 
 # Gray Zone and Exceptions
 
-C1 - **Modpack Devs:** You may modify my project Vanilla Refresh and include it in your project modified, specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may modify the default settings file. The file where the default settings is set is `data\vanilla_refresh\functions\other\default_settings.mcfunction` within the zip/jar. Change the values in this file to your liking and then rezip/rejar the project. This is the only file you have to modify to change the default settings.
+C1 - **Modpack Devs:** You may modify my projects and include it in your project modified specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may modify the default settings file. If you need help locating one of my project's default settings file, ping me @limesplatus on my [Discord Server](https://discord.gg/SyEGYGr5BF).
 
 C2 - Addons and compatibility are 100% allowed, but it still must follow
 the rule to not steal code or assets. References to file paths, for example "1_splatus:spellbound/items/dagger" and the likes is allowed for compatibility.
