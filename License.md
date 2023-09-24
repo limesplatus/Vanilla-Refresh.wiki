@@ -53,7 +53,7 @@ B4 - You may NOT redistribute single parts, files, or standalones of this projec
 
 # Gray Zone and Exceptions
 
-C1 - **Modpack Devs:** You may modify my projects and include it in your project modified specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may modify the default settings file. If you need help locating one of my project's default settings file, ping me @limesplatus on my [Discord Server](https://discord.gg/SyEGYGr5BF).
+C1 - Only one file is permitted to be edited in a public modpack, that being the mod's default settings file. This is helpful for modpack devs if they want certain features disabled from one of my mods. Join my discord if you need help locating this mod's default settings file.
 
 C2 - Addons and compatibility are 100% allowed, but it still must follow
 the rule to not steal code or assets. References to file paths, for example "1_splatus:spellbound/items/dagger" and the likes is allowed for compatibility.
