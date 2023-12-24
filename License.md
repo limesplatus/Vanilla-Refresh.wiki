@@ -32,7 +32,7 @@ A4 - You are PERMITTED to use my projects in your own modpacks but credit must b
 
 A5 - You are PERMITTED to make content on websites such as Youtube, Instagram, Twitter, etc, or on your own website covering my projects. You may also monetize this content. If providing a download link, it MUST link back to the official Project Pages.
 
-A6 - Images, audio, and text from my projects may be used in content you produce but credit must be given.
+A6 - Artwork, music, and other major assets from my projects may be used in content you produce but credit musst be given.
 
 A7 - You are PERMITTED to have my projects in world downloads and also in content like adventure maps
 
