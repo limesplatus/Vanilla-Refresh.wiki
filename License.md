@@ -65,12 +65,12 @@ C4 - Mojang Studios may use all the content and ideas provided in this pack as p
 C5 - Exceptions to this license
 may be granted, so if you have a special case we can discuss it on my [Discord Server](https://discord.gg/SyEGYGr5BF) or in DMs
 
-
+C6 - limesplatus (me) holds the right to take down works using their content at their discretion. Don't try to weave your way around the license or use loopholes in the license.
 
 ***
 
 
-All works of LimeSplatus are of and owned by LimeSplatus.
+All works of limesplatus are of and owned by limesplatus
 
 
 
