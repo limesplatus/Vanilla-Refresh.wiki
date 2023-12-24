@@ -7,7 +7,7 @@
 
 *Last Modified (major additions and changes): 7/13/2023*
 
-*Last Revised (grammar, clarifications):* 9/23/2023
+*Last Revised (grammar, clarifications):* 12/24/2023
 
 The license for all of my Minecraft projects! If you have questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF), or if its private, feel free to send a DM to @limesplatus, though it may take some time for me to answer.
 
