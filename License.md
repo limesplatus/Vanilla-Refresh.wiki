@@ -16,7 +16,9 @@ The license for all of my Minecraft projects!
 If you have questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF), or if its private, feel free to send a DM to @limesplatus, though it may take some time for me to answer.
 
 ### Unofficial Download Notice
-Some websites directly reupload my content. These websites not only break **rule B1** of the license below, but are also **not official nor endorsed by LimeSplatus**, so they may have old project files, outdated information, or even content that can harm your computer. **Do not** download my project files from websites that aren't my official project pages unless the download button links to my official project pages. Any harmful content downloaded from project pages that aren't my official project pages does not fall faulty on me. Here are the links to my official project pages - Modrinth: [https://modrinth.com/user/limesplatus](https://modrinth.com/user/limesplatus) Planet Minecraft [https://www.planetminecraft.com/member/splatus/](https://www.planetminecraft.com/member/splatus/)
+Some websites directly reupload my content. These websites not only break **rule B1** of the license below, but are also **not official nor endorsed by LimeSplatus**, so they may have old project files, outdated information, or even content that can harm your computer. **Do not** download my project files from websites that aren't my official project pages unless the download button links to my official project pages. Any harmful content downloaded from project pages that aren't my official project pages does not fall faulty on me. Find the links to my official project pages below
+- Modrinth: [https://modrinth.com/user/limesplatus](https://modrinth.com/user/limesplatus)
+- Planet Minecraft [https://www.planetminecraft.com/member/splatus/](https://www.planetminecraft.com/member/splatus/)
 
 ***
 
