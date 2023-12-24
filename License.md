@@ -11,6 +11,8 @@
 
 The license for all of my Minecraft projects! If you have questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF), or if its private, feel free to send a DM to @limesplatus, though it may take some time for me to answer.
 
+yes ik this is on the vanilla refresh wiki but its for all my projects!!!
+
 ***
 
 ### Unofficial Download Notice
