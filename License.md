@@ -60,12 +60,10 @@ the rule to not steal code or assets. References to file paths, for example "1_s
 
 C3 - Cracked/pirated users should not be using my projects, but there isn't much I can do about it besides telling you don't pirate. Consider giving Mojang the money they deserve for their game
 
-C4 - Mojang Studios may use all the content and ideas provided in this pack as part of their game. 
-
-C5 - Exceptions to this license
+C4 - Exceptions to this license
 may be granted, so if you have a special case we can discuss it on my [Discord Server](https://discord.gg/SyEGYGr5BF) or in DMs
 
-C6 - limesplatus (me) holds the right to take down works using their content at their discretion. Don't try to weave your way around the license or use loopholes in the license.
+C5 - limesplatus (me) holds the right to take down works using their content at their discretion. Don't try to weave your way around the license or use loopholes in the license.
 
 ***
 
