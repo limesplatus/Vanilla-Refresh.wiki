@@ -72,7 +72,8 @@ C5 - limesplatus (me) holds the right to take down works using their content at 
 ***
 
 
-All works of limesplatus are of and owned by limesplatus
+
+All works of limesplatus are of and owned by limesplatus :) 💚 
 
 
 
