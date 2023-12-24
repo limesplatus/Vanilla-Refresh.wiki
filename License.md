@@ -9,7 +9,7 @@
 
 *Last Revised (grammar, clarifications): 12/24/2023*
 
-# License
+** **
 
 The license for all of my Minecraft projects!
 
