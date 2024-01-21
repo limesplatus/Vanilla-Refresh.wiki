@@ -45,9 +45,9 @@ A7 - You are PERMITTED to have my projects in world downloads and also in conten
 
 # Prohibited Uses
 
-B1 - You may NOT redistribute or reupload this project, modified or unmodified.
+B1 - You may NOT publicly redistribute or reupload this project, modified or unmodified.
 
-B2 - You may NOT redistribute or reupload modified versions of this project in modpacks. Exception for one file type, [click here to view.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
+B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or a change to damage values, [Click here to see more about this exception.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
 B3 - You may NOT use entire chunks of code of this project in your own project
 
@@ -57,7 +57,7 @@ B4 - You may NOT redistribute single parts, files, or standalones of this projec
 
 # Gray Zone and Exceptions
 
-C1 - Only one file is permitted to be edited in a public modpack, that being the mod's default settings file. This is helpful for modpack devs if they want certain features disabled from one of my mods. Join my discord if you need help locating this mod's default settings file.
+C1 - Two things in my projects are permitted to be modified in a public modpack, that being the mod's default settings file and damage values. This is helpful for modpack devs if they want certain features disabled or if a boss/mob/hazard's values don't fit the modpack. Join my [Discord Server](https://discord.gg/SyEGYGr5BF) if you need help locating this mod's default settings file.
 
 C2 - Addons and compatibility are 100% allowed, but it still must follow
 the rule to not steal code or assets. References to file paths, for example "1_splatus:spellbound/items/dagger" and the likes is allowed for compatibility.
