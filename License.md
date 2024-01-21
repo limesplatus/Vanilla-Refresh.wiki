@@ -28,11 +28,11 @@ Some websites directly reupload my content. These websites not only break **rule
 A1 - You are PERMITTED to freely use this project on singleplayer worlds and multiplayer 
 worlds in your Minecraft game. 
 
-A2 - You are PERMITTED to modify this project's code in single player or in your own servers. [Click here to view more info about modpack deving and modification in shared modpacks.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
+A2 - You are PERMITTED to modify this project's code in single player or in your own servers.
 
-A3 - You are PERMITTED to view this project's code, take reference, and learn from it.
+A3 - You are PERMITTED to view this project's code (zip/jar can be extracted/unzipped and all code is in openable text files)
 
-A4 - You are PERMITTED to use my projects in your own modpacks but credit must be included in some way
+A4 - You are PERMITTED to use my projects in your own modpacks but credit must be included.
 
 A5 - You are PERMITTED to make content on websites such as Youtube, Instagram, Twitter, etc, or on your own website covering my projects. You may also monetize this content. If providing a download link, it MUST link back to the official Project Pages.
 
@@ -49,7 +49,7 @@ B1 - You may NOT publicly redistribute or reupload this project, modified or unm
 
 B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or a change to damage values, [Click here to see more about this exception.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
-B3 - You may NOT use entire chunks of code of this project in your own project
+B3 - You may NOT use chunks of code from this project in your own project.
 
 B4 - You may NOT redistribute single parts, files, or standalones of this project.
 
