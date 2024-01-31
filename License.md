@@ -7,7 +7,7 @@
 
 *Last Modified (major additions and changes): 7/13/2023*
 
-*Last Revised (grammar, clarifications): 1/21/2024*
+*Last Revised (grammar, clarifications): 1/31/2024*
 
 ** **
 
@@ -32,7 +32,7 @@ A2 - You are PERMITTED to modify this project's code in single player or in your
 
 A3 - You are PERMITTED to view this project's code (zip/jar can be extracted/unzipped and all code is in openable text files)
 
-A4 - You are PERMITTED to use my projects in your own modpacks but credit must be included.
+A4 - You are PERMITTED to include this project in your modpacks but credit must be included.
 
 A5 - You are PERMITTED to make content on websites such as Youtube, Instagram, Twitter, etc, or on your own website covering my projects. You may also monetize this content. If providing a download link, it MUST link back to the official Project Pages.
 
@@ -45,7 +45,7 @@ A7 - You are PERMITTED to have my projects in world downloads and also in conten
 
 # Prohibited Uses
 
-B1 - You may NOT publicly redistribute or reupload this project, modified or unmodified.
+B1 - You may NOT publicly redistribute or reupload this project, modified or unmodified. (See A4 for modpack allowance)
 
 B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or a change to damage values, [Click here to see more about this exception.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
