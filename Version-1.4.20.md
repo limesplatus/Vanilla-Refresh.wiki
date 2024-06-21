@@ -1,6 +1,6 @@
 # Changelog
 
-Vanilla Refresh has been updated to 1.21!
+### Vanilla Refresh has been updated to 1.21!
 
 Tthere are also a lot of improvements and changes in this version, like reuseable invisibility potions on armor stands, new soul link settings and improvements, redone creative mode item sets, bug fixes, and more! 
 
