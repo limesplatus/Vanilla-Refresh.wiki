@@ -1,7 +1,7 @@
 
 Vanilla Refresh has been updated to 1.21!
 
-In this version, there are also a lot of improvements and changes, like reusable invisibility potions on armor stands, new soul link settings and improvements, redone creative mode item sets, admin commands, and more! 
+In this version, there are also a lot of new improvements and changes, like reusable invisibility potions on armor stands, new soul link settings and improvements, redone creative mode item sets, and more! 
 
 # Changelog
 
