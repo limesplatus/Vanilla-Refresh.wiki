@@ -1,3 +1,9 @@
+# Changelog
+
+Vanilla Refresh has been updated to 1.21!
+
+Tthere are also a lot of improvements and changes in this version, like reuseable invisibility potions on armor stands, new soul link settings and improvements, redone creative mode item sets, bug fixes, and more! 
+
 
 ### Armor Stands & Item Frames
  - Splash invisibility potions and splash water bottles can now be used up to 10 times on different armor stands and item frames to make them invisible.
