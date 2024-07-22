@@ -32,7 +32,8 @@ Once you've finished making your changes to the default settings value file, mak
 Next, you'll be zipping/compressing back your zip with the newly edited values. Multi-select the entire `data` folder and the `pack.mcmeta` and then compress them into a zip. 
 - On Windows: You can multi select by Shift clicking files, and zip by right clicking -> Send to -> Compress (zipped) folder
 
-![image](https://github.com/user-attachments/assets/db096e47-8185-4132-a0c4-5740a68f4330)
+![image](https://github.com/user-attachments/assets/a0f941bf-b37c-48d1-8ee7-2cb10c45f2e5)
+
 
 Finally, place this file in your mods folder, and you're newly configured values should be set to every new world you create.
 
