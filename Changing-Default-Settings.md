@@ -2,16 +2,15 @@
 
 This page will cover how to adjust one of my projects default configured settings. 
 
-Due to the nature of datapacks, settings in my mods/datapacks can only be changed on a per world basis through a command, and not through a global config like most mods. This page will show you how to modify default settings values by editing a simple datapack that modifies settings values of my projects.
+Due to the nature of datapacks, settings in my mods/datapacks can only be changed on a per world basis through a command, and not through a global config like most mods. This page will show you how to modify default settings values by editing a simple mod that modifies settings values of my projects.
 
-# 1. Download Defaults Datapack
+# 1. Download Defaults Mod File
 
-First, we'll download the datapack that will be modifying the default settings. This datapack will basically inject new values into my projects without having to modify my original project files.
+First, we'll download the mod that will be modifying the default settings. This datapack will basically inject new values into my projects without having to modify my original project files.
 
 To save you the hastle of making a datapack, below you can download pre-made datapacks that modify default settings for each respective project. Click the one for the project you are modifying and download it.
 
-- [Vanilla Refresh.zip](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/defaults_vanilla_refresh.zip)
-- [True Ending.zip](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/defaults_vanilla_refresh.zip)
+- [Vanilla Refresh.zip](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/defaults.zip)
 
 ![image](https://github.com/user-attachments/assets/9d94db2b-54c8-4647-a02e-6342780ff87b)
 
