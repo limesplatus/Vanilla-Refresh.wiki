@@ -6,7 +6,7 @@ Due to the nature of datapacks, settings in my mods/datapacks can only be change
 
 # 1. Download Defaults Datapack
 
-First, we'll download the datapack that will be modifying the default settings. This datapack will basically inject new values into my projects without having to modify the original file. 
+First, we'll download the datapack that will be modifying the default settings. This datapack will basically inject new values into my projects without having to modify my original project files.
 
 To save you the hastle of making a datapack, below you can download pre-made datapacks that modify default settings for each respective project. Click the one for the project you are modifying and download it.
 
