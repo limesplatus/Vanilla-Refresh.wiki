@@ -6,6 +6,8 @@ At the moment only True Ending and Vanilla Refresh are supported (but if you’r
 
 Due to the nature of datapacks, settings in my mods/datapacks can only be changed on a per world basis through a command, and not through a global config like most mods. This page will show you how to modify default settings values by editing a simple mod that modifies settings values of my projects.
 
+[You can ask for help on my Discord Server](https://discord.gg/SyEGYGr5BF)
+
 # 1. Download Defaults Mod File
 
 First, we'll download the mod that will be modifying the default settings. This mod will basically inject new values into my projects without having to modify my original project files.
