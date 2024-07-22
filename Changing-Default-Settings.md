@@ -35,7 +35,7 @@ Once you've finished making your changes to the default settings value file, mak
 Next, you'll be zipping/compressing your edited files into a zip then into a jar. Multi-select the entire `data` folder, `pack.mcmeta` and other meta data folder/files and then compress them into a zip. Then, rename the file extension to .jar
 - On Windows: You can multi select by Shift clicking files, and zip by right clicking -> Send to -> Compress (zipped) folder. If you don’t have file extension editing enabled, you can enable it in **View**
 
-![image](https://github.com/user-attachments/assets/a0f941bf-b37c-48d1-8ee7-2cb10c45f2e5)
+![image](https://github.com/user-attachments/assets/e3a2c93d-eaa5-4942-8a10-96a02a642a5c)
 
 
 Finally, place this file in your mods folder, and your newly configured values should be set to every new world you create.
