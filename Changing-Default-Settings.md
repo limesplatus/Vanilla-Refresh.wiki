@@ -13,16 +13,29 @@ To save you the hastle of making a datapack, below you can download pre-made dat
 - [Vanilla Refresh.zip](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/defaults_vanilla_refresh.zip)
 - [True Ending.zip](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/defaults_vanilla_refresh.zip)
 
-![image](https://github.com/user-attachments/assets/125067ba-4a05-463e-8efd-809dc8d3be3e)
+![image](https://github.com/user-attachments/assets/9d94db2b-54c8-4647-a02e-6342780ff87b)
 
 
 # 2. Editing Values
 
-Once you've downloaded one of the zips above, extract/unzip it. Once its been unzipped, click through the folder paths starting at `data` until you reach `default_settings.mcfunction`
+Once you've downloaded one of the zips above, extract/unzip it. Once its been unzipped, click through the folder paths starting at `data` until you reach `default_settings.mcfunction`. This is where the settings values are stored.
 
-Though it has a .mcfunction file type, this is a text file, meaning you can open it with any text editor tool. On windows you can right click it and select *open with* or *open* and then select the app of your choice (like notepad or visual studio code)
+Though it has a .mcfunction file type, this is a text file, meaning you can open it with any text editor tool. On windows you can right click it and select **Open with* or **Open** and then select the text editor app of your choice (like notepad or visual studio code)
 
-Values are usually either true or false, a 1 or a 0, but some settings have multiple options that aren't just true or false. If editing Vanilla Refresh defaults, you can see what certain options equal in values ingame with Vanilla Refresh by using `/trigger gamerules` in chat. Otherwise, you'll likely just have to do trial and error.
+Once opened, you'll see a bunch of value lines that end looking something like this `set something, something_settings 0`. That `0` value is what determines what the setting is set to. The values usually represent true or false (a 1 or a 0), but some settings have multiple options that aren't just true or false. 
+- If editing Vanilla Refresh defaults, you can see what certain options equal in values ingame with Vanilla Refresh by using `/trigger gamerules` in chat. Otherwise, you'll likely just have to do trial and error by changing values.
+
+# 3. Saving, Packaging, & Testing
+
+Once you've finished making your changes to the default settings value file, make sure to save (Ctrl + s) and then close the file. 
+
+Next, you'll be zipping/compressing back your zip with the newly edited values. Multi-select the entire `data` folder and the `pack.mcmeta` and then compress them into a zip. 
+- On Windows: You can multi select by Shift clicking files, and zip by right clicking -> Send to -> Compress (zipped) folder
+
+![image](https://github.com/user-attachments/assets/db096e47-8185-4132-a0c4-5740a68f4330)
+
+Finally, place this file in your mods folder, and you're newly configured values should be set to every new world you create.
+
 
 
 
