@@ -13,6 +13,9 @@ To save you the hastle of making a datapack, below you can download pre-made dat
 - [Vanilla Refresh.zip](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/defaults_vanilla_refresh.zip)
 - [True Ending.zip](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/defaults_vanilla_refresh.zip)
 
+![image](https://github.com/user-attachments/assets/125067ba-4a05-463e-8efd-809dc8d3be3e)
+
+
 # 2. Editing Values
 
 Once you've downloaded one of the zips above, extract/unzip it. Once its been unzipped, click through the folder paths starting at `data` until you reach `default_settings.mcfunction`
