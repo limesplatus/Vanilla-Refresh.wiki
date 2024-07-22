@@ -10,7 +10,7 @@ First, we'll download the mod that will be modifying the default settings. This 
 
 Below, download the pre-made mod that modifies default settings. 
 
-- [Vanilla Refresh.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/defaults.zip)
+- [Download Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/defaults.zip)
 
 ![image](https://github.com/user-attachments/assets/9d94db2b-54c8-4647-a02e-6342780ff87b)
 
