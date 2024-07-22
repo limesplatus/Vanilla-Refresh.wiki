@@ -19,7 +19,7 @@ Below, download the pre-made mod that modifies default settings.
 
 # 2. Editing Values
 
-Once you've downloaded one of the zips above, extract/unzip it. Once its been unzipped, click through the folder paths `data/ls_defaults/function/defaults/` until you reach `[project].mcfunction`. This is where the settings values are stored.
+Once you've downloaded the mod file zip above, extract/unzip it. Once its been unzipped, click through the folder paths `data/ls_defaults/function/defaults/` until you reach `[project].mcfunction`. This is where the settings values are stored.
 
 Though it is a .mcfunction file type, this is actually a text file, meaning you can open it with any text editor tool. On windows you can right click it and select **Open with* or **Open** and then select the text editor app of your choice (like notepad or visual studio code)
 
