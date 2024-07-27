@@ -27,7 +27,7 @@ Once you've downloaded the mod file zip, extract/unzip it. Once its been unzippe
 This .mcfunction file is actually a text file, meaning you can open it with any text editor tool. 
 - **On windows:** You can right click it and select **Open with** or **Open** and then select the text editor app of your choice (like notepad or visual studio code)
 
-Once opened, you'll see a bunch of value lines that end looking something like this: `set something, something_settings 0`. That `0` value is what determines what the setting is set to. The values usually represent true or false (a 1 or a 0), but some settings have multiple options that aren't just true or false. 
+Once opened, you'll see a bunch of value lines that end looking something like this: `set something, something_settings 0`. That `0` value is what determines what the setting is set to, and the value you want to change. The values usually represent true or false (a 1 or a 0), but some settings have multiple options that aren't just true or false. 
 - If editing Vanilla Refresh defaults, you can see what certain options equal in values ingame with Vanilla Refresh by using `/trigger gamerules` in chat. Otherwise, you'll likely just have to do trial and error by changing values.
 
 # 3. Saving, Packaging, & Testing
@@ -35,7 +35,7 @@ Once opened, you'll see a bunch of value lines that end looking something like t
 Once you've finished making your changes to the default settings value file, make sure to save (Ctrl + s) and then close the file. 
 
 Next, you'll be zipping/compressing your edited files into a zip then into a jar. Multi-select the entire `data` folder, `pack.mcmeta` and other meta data folder/files and then compress them into a zip. Then, rename the file extension to .jar
-- On Windows: You can multi select by Shift clicking files, and zip by right clicking -> Send to -> Compress (zipped) folder. If you don’t have file extension editing enabled, you can enable it in **View**
+- **On Windows:** You can multi select by Shift clicking files, and zip by right clicking -> Send to -> Compress (zipped) folder. If you don’t have file extension editing enabled, you can enable it in **View**
 
 ![image](https://github.com/user-attachments/assets/e3a2c93d-eaa5-4942-8a10-96a02a642a5c)
 
