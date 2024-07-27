@@ -27,7 +27,7 @@ Once you've downloaded the mod file zip, extract/unzip it. Once its been unzippe
 This .mcfunction file is actually a text file, meaning you can open it with any text editor tool. 
 - **On windows:** You can right click it and select **Open with** or **Open** and then select the text editor app of your choice (like notepad or visual studio code)
 
-Once opened, you'll see a bunch of value lines that end looking something like this `set something, something_settings 0`. That `0` value is what determines what the setting is set to. The values usually represent true or false (a 1 or a 0), but some settings have multiple options that aren't just true or false. 
+Once opened, you'll see a bunch of value lines that end looking something like this: `set something, something_settings 0`. That `0` value is what determines what the setting is set to. The values usually represent true or false (a 1 or a 0), but some settings have multiple options that aren't just true or false. 
 - If editing Vanilla Refresh defaults, you can see what certain options equal in values ingame with Vanilla Refresh by using `/trigger gamerules` in chat. Otherwise, you'll likely just have to do trial and error by changing values.
 
 # 3. Saving, Packaging, & Testing
