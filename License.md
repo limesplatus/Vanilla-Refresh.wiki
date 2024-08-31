@@ -71,11 +71,9 @@ C5 - limesplatus (me) holds the right to take down works using their content at 
 
 ***
 
-
+This license applies to all limesplatus mods/datapacks, not just Vanilla Refresh
 
 All works of limesplatus are of and owned by limesplatus :) 💚 
-
-
 
 
 
