@@ -10,7 +10,7 @@ Need help? [Ask me on my Discord Server!](https://discord.gg/SyEGYGr5BF)
 
 # 1. Download Defaults Mod File
 
-Below, download the pre-made mod that modifies default settings. 
+Below, download the pre-made mod for your Minecraft version
 
 This mod will basically inject new values into my projects without having to modify the original project files.
 
