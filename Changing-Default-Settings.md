@@ -16,7 +16,7 @@ This mod will basically inject new values into my projects without having to mod
 
 
 - [Download 1.20.5_1.21+ Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.20.6_1.21%2B/ls_defaults.zip)
-- [Download 1.18-1.20.4 Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.18-1.20.4%2B/ls_defaults.zip)
+- [Download 1.18-1.20.4 Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.18-1.20.4/ls_defaults.zip)
 
 ![image](https://github.com/user-attachments/assets/9d94db2b-54c8-4647-a02e-6342780ff87b)
 
