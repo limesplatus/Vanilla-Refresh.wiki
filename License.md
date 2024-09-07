@@ -1,4 +1,4 @@
-> <- [Vanilla Refresh Wiki](https://github.com/AndresSplatus/Ultris/wiki)
+> <- [Vanilla Refresh Wiki](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License)
 >
 > <- [Spellbound Weapons Wiki](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
 >
