@@ -9,8 +9,11 @@ These commands can only be performed by players with operator permissions, or in
 |              Items Sets              | /function vanilla_refresh:_z_item_sets                     | Opens the item sets menu, allowing you to quickly grab a set of armor or a build pallete                                                                     |
 |                 Wands                | /function vanilla_refresh:_z_wands                         | Opens the wands menu. Use wands to teleport instantly where you're looking or to reposition and freeze mobs for modeling.                                    |
 |             Night Vision             | /function vanilla_refresh:_z_night_vision                  | Toggles on permanent night vision. The effects of this are individual, not global.                                                                           |
-
-#
+| | |
+| | |
+| | |
+| | |
+| | |
 |             TP Overworld             | /function vanilla_refresh:admin/_teleport/d/overworld      | Teleports you to the overworld                                                                                                                               |
 |               TP Nether              | /function vanilla_refresh:admin/_teleport/d/nether         | Teleports you to the nether                                                                                                                                  |
 |              TP The End              | /function vanilla_refresh:admin/_teleport/the_end          | Teleports you to the central end island                                                                                                                                   |
