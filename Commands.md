@@ -1,10 +1,13 @@
 
 
-## Admin / Operator Commands
+# Admin / Operator Commands
 These commands can only be performed by players with operator permissions, or in a world/LAN with cheats enabled.
 
-Cmmands are run with the prefix `/function `and then the command ID below
-- e.x. `/function vanilla_refresh:_settings`
+## Prefix
+- Commands are run with the prefix `/function `and then the command ID below
+  - e.x. `/function vanilla_refresh:_settings`
+
+***
 
 |                                      | Command ID                                                    | Description                                                                                                                                                  |
 |--------------------------------------|------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
