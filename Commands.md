@@ -20,7 +20,7 @@ These commands can only be performed by players with operator permissions, or in
 | | |
 | | |
 | | |
-|             TP Overworld             | vanilla_refresh:admin/_teleport/d/overworld      | Teleports you to the overworld                                                                                                                               |
+|             TP Overworld             | vanilla_refresh:admin/_teleport/d/overworld      | Teleports you to the overworld                                                                                                                                                                                                                                                      |
 |               TP Nether              | vanilla_refresh:admin/_teleport/d/nether         | Teleports you to the nether                                                                                                                                  |
 |              TP The End              | vanilla_refresh:admin/_teleport/the_end          | Teleports you to the central end island                                                                                                                                   |
 |            TP World Spawn            | vanilla_refresh:admin/_teleport/world_spawn      | Teleports you to world spawn                                                                                                                                 |
