@@ -1,8 +1,9 @@
 Welcome to the Vanilla-Refresh wiki!
 
 ## Pages
-- [License](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License)
-- [Changing Default Settings](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Changing-Default-Settings)
+### - [License](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License)
+### - [Changing Default Settings](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Changing-Default-Settings)
+### - [Admin Commands](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Commands)
 
 ***
 
