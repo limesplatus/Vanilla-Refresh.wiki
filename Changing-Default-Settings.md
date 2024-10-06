@@ -26,7 +26,8 @@ This mod will basically inject new values into my projects without having to mod
 
 Once you've downloaded the mod file zip, extract/unzip it. Once its been unzipped, click through the folder paths `data/ls_defaults/function/defaults/` until you reach `[project].mcfunction`. This is where the settings values are stored.
 
-### Editing 
+> [project].mcfunction
+
 This .mcfunction file is actually a text file, meaning you can open it with any text editor tool. 
 - **On windows:** You can right click it and select **Open with** or **Open** and then select the text editor app of your choice (like notepad or visual studio code)
 
