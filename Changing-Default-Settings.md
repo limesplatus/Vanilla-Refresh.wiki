@@ -12,8 +12,6 @@ Need help? [Ask me on my Discord Server!](https://discord.gg/SyEGYGr5BF)
 
 Below, download the pre-made mod for your Minecraft version
 
-This mod will basically inject new values into my projects without having to modify the original project files.
-
 
 ## - Download: [1.21.5+ Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.21.5+/ls_defaults.zip)
 ## - Download: [1.20.5-1.21.4+ Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.20.5-1.21.4/ls_defaults.zip)
