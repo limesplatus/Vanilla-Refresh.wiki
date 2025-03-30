@@ -35,9 +35,10 @@ Once opened, you'll see a bunch of value lines that end looking something like t
 
 # 3. Saving, Packaging, & Testing
 
-Once you've finished making your changes to the default settings value file, make sure to save (Ctrl + s) and then close the file. 
+Once you've finished making your changes, save (Ctrl + s) and then close the file. 
 
 Next, you'll be compressing your edited files into a zip. Multi-select the entire `data` folder, `pack.mcmeta` and other meta data folder/files and then compress them into a zip. Then, rename the file extension to .jar
+
 _- **On Windows:** You can multi select by Shift clicking files, and zip those files by right clicking -> Send to -> Compress (zipped) folder. If you don’t have file extension editing enabled, you can enable it in **View** at the top_
 
 ![image](https://github.com/user-attachments/assets/e3a2c93d-eaa5-4942-8a10-96a02a642a5c)
