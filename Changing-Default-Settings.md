@@ -23,7 +23,7 @@ Below, download the pre-made mod for your Minecraft version
 
 # 2. Editing Values
 
-Once you've downloaded the mod file zip, extract/unzip it. Once its been unzipped, go to `data/ls_defaults/function/defaults/` and find `[project].mcfunction`. This is where the settings values are stored.
+Once you've downloaded the mod file zip, extract/unzip it. Once its been unzipped, go to `data/ls_defaults/function/defaults/` and find `[project].mcfunction`. This is a where the settings values are stored. 
 
 > [project].mcfunction
 
