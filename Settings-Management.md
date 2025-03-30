@@ -15,7 +15,8 @@ Below, download the pre-made mod for your Minecraft version
 This mod will basically inject new values into my projects without having to modify the original project files.
 
 
-## - Download: [1.21+ / 1.20.5+ Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.20.5_1.21%2B/ls_defaults.zip)
+## - Download: [1.21.5+ Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.21.5+/ls_defaults.zip)
+## - Download: [1.20.5-1.21.4+ Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.20.5_1.21%2B/ls_defaults.zip)
 ## - Download: [1.20.2-1.20.4 Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.20.2-1.20.4/ls_defaults.zip)
 ## - Download: [1.18-1.20.1 Defaults.jar](https://github.com/SpluoSplatus/Vanilla-Refresh/blob/main/defaults/1.20.1-below/ls_defaults.zip)
 
