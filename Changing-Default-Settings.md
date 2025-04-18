@@ -1,4 +1,4 @@
-
+<- [Home](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Home)
 
 This page will cover how to adjust one of my projects default configured settings. 
 
