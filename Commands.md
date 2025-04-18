@@ -1,4 +1,4 @@
-
+<- [Home](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Home)
 
 # Admin / Operator Commands
 These commands can only be performed by players with operator permissions, or in a world/LAN with cheats enabled.
