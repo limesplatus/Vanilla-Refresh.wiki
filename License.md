@@ -22,7 +22,7 @@ Some websites directly reupload my content. These websites not only break **rule
 
 ***
 
-# Permitted Uses
+# ✅ Permitted Uses
 
 
 A1 - You are PERMITTED to freely use this project on singleplayer worlds and multiplayer 
@@ -43,7 +43,7 @@ A7 - You are PERMITTED to have my projects in world downloads and also in conten
 
 
 
-# Prohibited Uses
+# ❌ Prohibited Uses
 
 B1 - You may NOT publicly redistribute or reupload this project, modified or unmodified. (See A4 for modpack allowance)
 
@@ -55,7 +55,7 @@ B4 - You may NOT redistribute single parts, files, or standalones of this projec
 
 
 
-# Gray Zone and Exceptions
+# ⚫ Gray Zone and Exceptions
 
 C1 - Modification exceptions: default settings file and damage values. These files can be modified and included with public mod packs. Checkout the [Changing Default Settings Guide](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Changing-Default-Settings) for more info.
 
