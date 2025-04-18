@@ -7,7 +7,7 @@
 
 *Last Modified (major additions and changes): 7/13/2023*
 
-*Last Revised (grammar, clarifications): 1/31/2024*
+*Last Revised (grammar, clarifications): 4/18/2025*
 
 ** **
 
@@ -62,12 +62,10 @@ C1 - Modification exceptions: default settings file and damage values. These fil
 C2 - Addons and compatibility are 100% allowed, but it still must follow
 the rule to not steal code or assets. References to file paths, for example "1_splatus:spellbound/items/dagger" and the likes is allowed for compatibility.
 
-C3 - Cracked/pirated users should not be using my projects, but there isn't much I can do about it besides telling you don't pirate. Consider giving Mojang the money they deserve for their game
-
-C4 - Exceptions to this license
+C3 - Exceptions to this license
 may be granted, so if you have a special case we can discuss it on my [Discord Server](https://discord.gg/SyEGYGr5BF) or in DMs
 
-C5 - limesplatus (me) holds the right to take down works using their content at their discretion.
+C4 - limesplatus (me) holds the right to take down works using their content at their discretion.
 
 ***
 
