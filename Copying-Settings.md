@@ -1,3 +1,7 @@
+<- [Home](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Home)
+
+# Copying Settings from One World to Another
+
 If using Vanilla Refresh 1.21.2 or higher, you can copy your settings from one world to another.
 
 1. On the world selection screen, select your world and click "Edit" at the bottom
