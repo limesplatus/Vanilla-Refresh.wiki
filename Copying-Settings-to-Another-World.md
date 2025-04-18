@@ -1,6 +1,6 @@
 <- [Home](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Home)
 
-# Copying Settings from One World to Another
+# Copying Settings to Another World
 
 If using Vanilla Refresh 1.21.2 or higher, you can copy your settings from one world to another.
 
