@@ -49,7 +49,7 @@ B1 - You may NOT publicly redistribute or reupload this project, modified or unm
 
 B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or a change to damage values, [Click here to see more about this exception.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
-B3 - You may NOT use chunks of code from this project in your own project.
+B3 - You may NOT use large portions of code from this project in your own project.
 
 B4 - You may NOT redistribute single parts, files, or standalones of this project.
 
