@@ -4,3 +4,9 @@ If using Vanilla Refresh 1.21.2 or higher, you can copy your settings from one w
 2. Click "Open World Folder"
 3. Locate in the `data` folder of your world for the file `command_storage_vanilla_refresh_config`
 4. Copy the file and then paste it into another world from your `saves` folder, and the settings should be set to that world too
+
+![image](https://github.com/user-attachments/assets/286ab7e2-94ba-4635-a104-0e0d24e16745)
+
+![image](https://github.com/user-attachments/assets/4a155624-90c0-48f3-bd02-5b8a63171e5a)
+
+![image](https://github.com/user-attachments/assets/e7c142ac-e2ca-463c-8751-475295266e8e)
