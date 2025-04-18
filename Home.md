@@ -3,6 +3,7 @@ Welcome to the Vanilla-Refresh wiki!
 ## Pages
 ### - [License](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License)
 ### - [Changing Default Settings](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Changing-Default-Settings)
+### - [Copying Settings from One World to Another](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Copying-Settings-from-One-World-to-Another)
 ### - [Admin Commands](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Commands)
 
 ***
