@@ -12,10 +12,10 @@ These commands can only be performed by players with operator permissions, or in
 |                                      | Command ID                                                    | Description                                                                                                                                                  |
 |--------------------------------------|------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |               Settings               | vanilla_refresh:_settings                        | Opens the settings menu, allowing you to toggle and configure features                                                                                       |
-|              Drop Clear              | vanilla_refresh:_z_drop_clear_items              | Toggles on drop clear, which deletes items you drop. Helpful for quickly removing items from your inventory. The effects of this are individual, not global. |
 |              Items Sets              | vanilla_refresh:_x_item_sets                     | Opens the item sets menu, allowing you to quickly grab a set of armor or a build pallete                                                                     |
 |                 Wands                | vanilla_refresh:_x_wands                         | Opens the wands menu. Use wands to teleport instantly where you're looking or to reposition and freeze mobs for modeling.                                    |
-|             Night Vision             | vanilla_refresh:_x_night_vision                  | Toggles on permanent night vision. The effects of this are individual, not global.                                                                           |
+|             Night Vision             | vanilla_refresh:_x_night_vision                  | Toggles on permanent night vision. The effects of this are individual, not global.   
+|              Drop Clear              | vanilla_refresh:_z_drop_clear_items              | Toggles on drop clear, which deletes items you drop. Helpful for quickly removing items from your inventory. The effects of this are individual, not global. |                                                                        |
 | | |
 | | |
 | | |
