@@ -41,7 +41,7 @@ Next, rename the edited .zip file extension to .jar
 
 _- **On Windows:** Enable file extension editing in **View** at the top_
 
-![image](https://github.com/user-attachments/assets/e3a2c93d-eaa5-4942-8a10-96a02a642a5c)
+<img width="326" alt="image" src="https://github.com/user-attachments/assets/f02c8078-60d9-4dda-ab08-7226fddb2510" />
 
 
 Finally, with the .zip renamed to .jar, place this file in your mods folder, and your newly configured values should be set to every new world you create.
