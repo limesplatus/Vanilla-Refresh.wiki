@@ -39,7 +39,7 @@ Once you've finished making your changes, save (Ctrl + s) and then close the fil
 
 Next, rename the edited .zip file extension to .jar
 
-_- **On Windows:** You can multi select by Shift clicking files, and zip those files by right clicking -> Send to -> Compress (zipped) folder. If you don’t have file extension editing enabled, you can enable it in **View** at the top_
+_- **On Windows:** Enable file extension editing in **View** at the top_
 
 ![image](https://github.com/user-attachments/assets/e3a2c93d-eaa5-4942-8a10-96a02a642a5c)
 
