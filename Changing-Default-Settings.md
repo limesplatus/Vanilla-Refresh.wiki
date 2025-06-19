@@ -37,7 +37,7 @@ Once opened, you'll see a bunch of value lines that end looking something like t
 
 Once you've finished making your changes, save (Ctrl + s) and then close the file. 
 
-Next, rename the file extension to .jar
+Next, rename the edited .zip file extension to .jar
 
 _- **On Windows:** You can multi select by Shift clicking files, and zip those files by right clicking -> Send to -> Compress (zipped) folder. If you don’t have file extension editing enabled, you can enable it in **View** at the top_
 
