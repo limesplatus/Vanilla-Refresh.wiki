@@ -39,7 +39,7 @@ Once you've finished making your changes, save (Ctrl + s) and then close the fil
 
 Next, rename the edited .zip file extension to .jar
 
-_- **On Windows:** Enable file extension editing in **View** at the top_
+_- **On Windows:** If you can't edit the file extension from renaming, enable file extension editing in **View** at the top_
 
 <img width="326" alt="image" src="https://github.com/user-attachments/assets/f02c8078-60d9-4dda-ab08-7226fddb2510" />
 
