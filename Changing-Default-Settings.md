@@ -23,7 +23,7 @@ Below, download the pre-made mod for your Minecraft version
 
 # 2. Editing Values
 
-Once you've downloaded the mod file zip, open the zip file and inside go to `data/ls_defaults/function/defaults/` and find `[project].mcfunction`. This is a where the settings values are stored. 
+Once you've downloaded the mod file zip, extract/unzip it. Once its been unzipped, go to `data/ls_defaults/function/defaults/` and find `[project].mcfunction`. This is a where the settings values are stored. 
 
 > [project].mcfunction
 
@@ -31,17 +31,17 @@ This .mcfunction file is a text file: you can open it with any text editor tool.
 - _**On windows:** You can right click it and select **Open with** or **Open** and then select the text editor app of your choice (like notepad or visual studio code)_
 
 Once opened, you'll see a bunch of value lines that end looking something like this: `set something something_settings 0` or `something set value 0`. That `0` value at the end is what determines what the setting is set to, and the value you want to change. The values usually represent true or false (a 1 or a 0), but some settings have multiple options that aren't just true or false. 
-- If editing Vanilla Refresh defaults, you can see what certain options equal in values ingame with Vanilla Refresh by using `/trigger gamerules` in chat and hovering over a setting. Otherwise, you'll likely just have to do trial and error by changing values.
+- If editing Vanilla Refresh defaults, you can see what certain options equal in values ingame with Vanilla Refresh by using `/trigger gamerules` in chat. Otherwise, you'll likely just have to do trial and error by changing values.
 
 # 3. Saving, Packaging, & Testing
 
 Once you've finished making your changes, save (Ctrl + s) and then close the file. 
 
-Next, rename the edited .zip file extension to .jar
+Next, you'll be compressing your edited files into a zip. Multi-select the entire `data` folder, `pack.mcmeta` and other meta data folder/files and then compress them into a zip. Then, rename the file extension to .jar
 
-_- **On Windows:** If you can't edit the file extension from renaming, enable file extension editing in **View** at the top_
+_- **On Windows:** You can multi select by Shift clicking files, and zip those files by right clicking -> Send to -> Compress (zipped) folder. If you don’t have file extension editing enabled, you can enable it in **View** at the top_
 
-<img width="326" alt="image" src="https://github.com/user-attachments/assets/f02c8078-60d9-4dda-ab08-7226fddb2510" />
+![image](https://github.com/user-attachments/assets/e3a2c93d-eaa5-4942-8a10-96a02a642a5c)
 
 
 Finally, with the .zip renamed to .jar, place this file in your mods folder, and your newly configured values should be set to every new world you create.
