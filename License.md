@@ -7,7 +7,7 @@
 
 *Last Modified (major additions and changes): 7/13/2023*
 
-*Last Revised (grammar, clarifications): 4/18/2025*
+*Last Revised (grammar, clarifications): 12/25/2025*
 
 ** **
 
@@ -46,6 +46,8 @@ A7 - You are PERMITTED to have my projects in world downloads and also in conten
 # ❌ Prohibited Uses
 
 B1 - You may NOT publicly redistribute or reupload this project, modified or unmodified. (See A4 for modpack allowance)
+
+  - Modifications can be sent privately (through platforms like e.x. discord). Prohibited distribution "publicly" refers to public downloads online, especially ones that can be monetized.
 
 B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or a change to damage values, [Click here to see more about this exception.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
