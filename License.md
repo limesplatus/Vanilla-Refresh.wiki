@@ -30,7 +30,7 @@ worlds in your Minecraft game.
 
 A2 - You are PERMITTED to modify this project's code in single player or in your own servers.
 
-A3 - You are PERMITTED to view this project's code (zip/jar can be extracted/unzipped and all code is in openable text files)
+A3 - You are PERMITTED to view this project's code
 
 A4 - You are PERMITTED to include this project in your modpacks but credit must be included.
 
@@ -45,7 +45,7 @@ A7 - You are PERMITTED to have my projects in world downloads and also in conten
 
 # ❌ Prohibited Uses
 
-B1 - You may NOT publicly redistribute or reupload this project, modified or unmodified. (See A4 for modpack allowance)
+B1 - You may NOT publicly redistribute or reupload this project. (See A4 for modpack allowance)
 
   - Modifications can be sent privately (through platforms like e.x. discord). Prohibited distribution "publicly" refers to public downloads online, especially ones that can be monetized.
 
