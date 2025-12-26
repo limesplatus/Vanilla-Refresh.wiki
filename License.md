@@ -59,7 +59,7 @@ B4 - You may NOT redistribute single parts, files, or standalones of this projec
 
 # ⚫ Gray Zone and Exceptions
 
-C1 - Modification exceptions: default settings file and damage values. These files can be modified and included with public mod packs. Checkout the [Changing Default Settings Guide](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Changing-Default-Settings) for more info.
+C1 - Modification exceptions: default settings file, damage values, compatibility, and other minor changes. These files can be modified and included with public mod packs. Checkout the [Changing Default Settings Guide](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/Changing-Default-Settings) for more info.
 
 C2 - Addons and compatibility are 100% allowed, but it still must follow
 the rule to not steal code or assets. References to file paths, for example "1_splatus:spellbound/items/dagger" and the likes is allowed for compatibility.
