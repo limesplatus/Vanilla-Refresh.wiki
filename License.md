@@ -5,7 +5,7 @@
 > <- [Ultris Wiki](https://github.com/AndresSplatus/Ultris/wiki)
 
 
-*Last Modified (major additions and changes): 7/13/2023*
+*Last Modified (major additions and changes): 12/26/2025*
 
 *Last Revised (grammar, clarifications): 12/25/2025*
 
@@ -49,7 +49,7 @@ B1 - You may NOT publicly redistribute or reupload this project, modified or unm
 
   - Modifications can be sent privately (through platforms like e.x. discord). Prohibited distribution "publicly" refers to public downloads online, especially ones that can be monetized.
 
-B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or a change to damage values, [Click here to see more about this exception.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
+B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or minor changes, like to damage values, or changes for compatibility, [Click here to see more about this exception.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
 
 B3 - You may NOT use large portions of code from this project in your own project.
 
