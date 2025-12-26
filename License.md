@@ -49,7 +49,7 @@ B1 - You may NOT publicly redistribute or reupload this project. (See A4 for mod
 
   - Modifications can be sent privately (through platforms like e.x. discord). Prohibited distribution "publicly" refers to public downloads online, especially ones that can be monetized.
 
-B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or minor changes, like to damage values, or changes for compatibility, [Click here to see more about this exception.](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License#gray-zone-and-exceptions)
+B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or minor changes, like to damage values, or changes for compatibility.
 
 B3 - You may NOT use large portions of code from this project in your own project.
 
@@ -66,8 +66,6 @@ the rule to not steal code or assets. References to file paths, for example "1_s
 
 C3 - Exceptions to this license
 may be granted, so if you have a special case we can discuss it on my [Discord Server](https://discord.gg/SyEGYGr5BF) or in DMs
-
-C4 - limesplatus (me) holds the right to take down works using their content at their discretion.
 
 ***
 
