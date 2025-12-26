@@ -49,7 +49,7 @@ B1 - You may NOT publicly redistribute or reupload this project. (See A4 for mod
 
   - Modifications can be sent privately (through platforms like e.x. discord). Prohibited distribution "publicly" refers to public downloads online, especially ones that can be monetized.
 
-B2 - You may NOT redistribute or reupload modified versions of this project in modpacks unless your modification is a default settings modification or minor changes, like to damage values, or changes for compatibility.
+B2 - You may NOT redistribute highly modified versions of this project in modpacks. Allow modifications include default settings changes, damage values, compatibility, or other small changes.
 
 B3 - You may NOT use large portions of code from this project in your own project.
 
